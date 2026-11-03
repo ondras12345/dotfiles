@@ -596,6 +596,9 @@ Electronics:
         Motion and Position:
             _aliases:
                 - Position Sensors
+        Magnetic:
+            _aliases:
+                - Hall Sensors
     Modules:
         _aliases:
             - Charger Modules
