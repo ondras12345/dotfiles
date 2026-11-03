@@ -77,7 +77,11 @@ if filereadable($HOME . "/.vim/autoload/plug.vim")
 
     " LaTeX plugins {{{2
     if executable("pdflatex")
-        Plug 'lervag/vimtex'
+        if v:version < 902
+            Plug 'lervag/vimtex', { 'commit': '997878de3c0c1a6a73326375744ebc483cb65823' }
+        else
+            Plug 'lervag/vimtex'
+        endif
     endif
 
     " Color schemes {{{2
