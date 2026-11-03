@@ -527,6 +527,9 @@ filextype *.xoj xournal %c &
 
 filextype *.xopp,*.pdf xournalpp %c 2>/dev/null &
 
+filextype *.pdf evince %c &
+filextype *.pdf papers %c &
+
 filextype */
         \ {View in Nautilus}
         \ nautilus --new-window %f &,
