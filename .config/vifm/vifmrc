@@ -513,7 +513,7 @@ nnoremap K 5k
 " https://superuser.com/questions/113855/creating-symbolic-links
 command ln ln -s %f:p %D
 
-nnoremap ,t :!gnome-terminal &<cr>
+nnoremap ,t :!ptyxis --new-window &<cr>
 nnoremap ,f :!xdg-open .<cr>
 
 
