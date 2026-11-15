@@ -64,11 +64,9 @@ if filereadable($HOME . "/.vim/autoload/plug.vim")
         "cd ~/.vim/plugged/YouCompleteMe
         "./install.py --clangd-completer --rust-completer --java-completer
 
-        if executable("javac")
-            Plug 'puremourning/vimspector'
-            " :VimspectorInstall!
-            " put config in ~/.vim/ftplubin/java.vim
-        endif
+        Plug 'puremourning/vimspector'
+        " cd ~/.vim/plugged/vimspector
+        " ./install_gadget.py --force-enable-java --enable-cpp --enable-c --enable-python
 
         if (g:plugins_yocto)
             Plug 'https://git.yoctoproject.org/git/poky', { 'rtp': 'bitbake/contrib/vim' }
@@ -483,10 +481,7 @@ nnoremap <silent> <leader>cw <cmd>execute 'YcmCompleter RefactorRename' input( '
 " use ctrl+space to trigger semantic completion e.g. in C files
 
 " vimspector {{{2
-let g:vimspector_base_dir=$HOME.'/.vim/bundle/vimspector'
-" this didn't seem to work, needed to do this instead:
-" cd ~/.vim/plugged/vimspector
-" ./install_gadget.py --force-enable-java --enable-cpp --update-gadget-config
+let g:vimspector_base_dir=$HOME.'/.vim/plugged/vimspector'
 "let g:vimspector_install_gadgets = [ 'java-debug-adapter' ]
 
 let g:vimspector_enable_mappings='HUMAN'
