@@ -29,7 +29,6 @@ Forward Voltage:
         - Voltage - Forward (Vf) (Max) @ If
         - Vf - Forward Voltage
         - Max. forward voltage
-        - Breakdown voltage
         - Operating voltage
 Frequency:
     _aliases:
