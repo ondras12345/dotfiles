@@ -228,7 +228,7 @@ augroup END
 if has("gui_running")
     set guioptions-=T  " hide the toolbar
     "set viminfofile=$HOME/.viminfo  " share .viminfo
-    set guifont=Ubuntu\ Mono\ 12
+    set guifont=Ubuntu\ Mono\ 11
 
     " Open on the left half of the screen
     set lines=84 columns=157
