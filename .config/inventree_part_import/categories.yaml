@@ -179,6 +179,8 @@ Electronics:
                     - Mounting Type
                     - Package Type
                     - Forward Voltage
+            _aliases:
+                - White LEDs
         Schottky:
             _description: Schottky Diodes
             _parameters:
@@ -763,6 +765,7 @@ MISC:
         - General Purpose Tools - Others
         - Tools
         - Clamping Levers
+        - LED Heat Sinks & Thermal Substrates
 Chemicals:
     _aliases:
         - Cleaning & maintaining products
