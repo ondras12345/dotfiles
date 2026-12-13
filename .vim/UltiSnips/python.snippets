@@ -7,3 +7,9 @@ def main() -> int:
 if __name__ == "__main__":
     raise SystemExit(main())
 endsnippet
+
+snippet arg
+parser = argparse.ArgumentParser()
+parser.add_argument($0)
+args = parser.parse_args()
+endsnippet
