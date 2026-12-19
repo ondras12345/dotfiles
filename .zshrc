@@ -102,8 +102,8 @@ plugins=(
     vim-interaction
     timer
     zsh-autosuggestions
-    zsh-history-substring-search
-    zsh-syntax-highlighting
+    zsh-syntax-highlighting  # should be the last
+    zsh-history-substring-search  # must go after zsh-syntax-highlighting
 )
 
 TIMER_THRESHOLD=1
