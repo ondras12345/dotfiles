@@ -1,9 +1,6 @@
 [submodule ".config/zathura"]
 	path = .config/zathura/dracula
 	url = https://github.com/dracula/zathura
-[submodule ".config/zsh/plugins/zsh-autosuggestions"]
-	path = .config/zsh/plugins/zsh-autosuggestions
-	url = https://github.com/zsh-users/zsh-autosuggestions
 [submodule ".config/zsh/plugins/zsh-history-substring-search"]
 	path = .config/zsh/plugins/zsh-history-substring-search
 	url = https://github.com/zsh-users/zsh-history-substring-search
@@ -16,9 +13,6 @@
 [submodule ".config/zsh/themes/dracula"]
 	path = .config/zsh/themes/dracula
 	url = https://github.com/dracula/zsh.git
-[submodule ".config/zsh/plugins/zsh-syntax-highlighting"]
-	path = .config/zsh/plugins/zsh-syntax-highlighting
-	url = https://github.com/zsh-users/zsh-syntax-highlighting.git
 [submodule ".config/todo/actions.d/dorecur"]
 	path = .config/todo/actions.d/dorecur
 	url = https://github.com/owenh000/todo.txt-cli-dorecur
